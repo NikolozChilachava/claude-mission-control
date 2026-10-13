@@ -21,3 +21,18 @@ jobs:
         run: python -m compileall -q server.py hook_event.py install_hooks.py
       - name: Check JavaScript syntax
         run: node --check app.js
+
+  mod:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+      # Both commands run without a session, a sign-in or the network.
+      - name: Validate mod
+        run: claude plugin validate .
+      - name: Test mod
+        run: claude plugin test .

@@ -1,0 +1,17 @@
+{
+  "name": "claude-mission-control",
+  "metadata": {
+    "description": "Mission Control: a live dashboard pane for Claude Code subagents."
+  },
+  "owner": {
+    "name": "Nikoloz Chilachava",
+    "url": "https://github.com/NikolozChilachava"
+  },
+  "plugins": [
+    {
+      "name": "mission-control",
+      "source": "./",
+      "description": "A live pane showing what the session's subagents are doing, drawn only from recorded session events."
+    }
+  ]
+}

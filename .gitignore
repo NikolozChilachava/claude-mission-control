@@ -17,3 +17,6 @@ settings.json.backup-*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Claude Code mod: type declarations the engine writes beside a loaded mod
+.claude-plugin/types/

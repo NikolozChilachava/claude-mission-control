@@ -1,0 +1,29 @@
+{
+  "name": "mission-control",
+  "version": "1.1.0",
+  "description": "Mission Control: a live dashboard pane for Claude Code subagents. Hierarchy, models, tasks, current actions, run time, tokens, estimated cost and task progress, all recorded from session events with no extra model calls",
+  "author": {
+    "name": "Nikoloz Chilachava",
+    "url": "https://github.com/NikolozChilachava"
+  },
+  "homepage": "https://github.com/NikolozChilachava/claude-mission-control",
+  "repository": "https://github.com/NikolozChilachava/claude-mission-control",
+  "keywords": [
+    "claude-code",
+    "claude-code-mod",
+    "claude-code-plugin",
+    "dashboard",
+    "subagents",
+    "agents",
+    "observability"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "autoOpen": {
+      "title": "Open when subagents start",
+      "description": "Open the Mission Control pane when the session starts a subagent. It never takes the keyboard, and it stays closed for the rest of the session once you close it.",
+      "type": "boolean",
+      "default": true
+    }
+  }
+}
